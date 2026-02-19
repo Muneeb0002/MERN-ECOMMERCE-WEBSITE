@@ -1,0 +1,8 @@
+@font-face {
+  font-family: 'MyFont';
+  src: url('../src/fonts/Roboto-VariableFont_wdth\,wght.ttf'); /* Simple path, no format needed */
+}
+body {
+  font-family: 'MyFont';
+  background-color:black; 
+}
